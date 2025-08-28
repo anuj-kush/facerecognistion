@@ -1,0 +1,18 @@
+admin:
+user-Kushwaha
+password-Anuj@9935
+
+
+
+
+To generate the encodings, open the Django shell and run your utility function:
+
+
+
+python manage.py shell
+>>> from attendance_app.face_recognition_logic import update_student_encodings
+>>> update_student_encodings()
+>>> exit()
+
+
+NOTE: You only need to do this once after adding or changing student photos.

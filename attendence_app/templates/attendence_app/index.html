@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real-Time Attendance System</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background-color: #f4f4f4; }
+        h1 { color: #333; }
+        #video-container {
+            margin: 20px auto;
+            border: 5px solid #333;
+            width: 640px; /* Adjust as needed */
+            height: 480px; /* Adjust as needed */
+            background-color: #000;
+        }
+    </style>
+</head>
+<body>
+    <h1>Real-Time Face Recognition Attendance</h1>
+    <div id="video-container">
+        <img src="{% url 'video_feed' %}" width="640" height="480">
+    </div>
+</body>
+</html>
